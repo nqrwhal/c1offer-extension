@@ -1,5 +1,7 @@
 # Capital One Offers Shopping Trips Helper
 
+MIT License
+
 A Chrome extension that enhances the Capital One Offers Shopping Trips page with:
 
 - trip status from the `version=2` payload
