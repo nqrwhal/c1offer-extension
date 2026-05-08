@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Capital One Offers Shopping Trips Helper",
+  "version": "0.1.0",
+  "description": "Adds trip status and cashback details to the Capital One Offers shopping trips table.",
+  "permissions": [],
+  "host_permissions": ["https://capitaloneoffers.com/*"],
+  "web_accessible_resources": [
+    {
+      "resources": ["inject.js"],
+      "matches": ["https://capitaloneoffers.com/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://capitaloneoffers.com/c1-offers/shopping-trips*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
