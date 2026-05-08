@@ -7,6 +7,12 @@ A Chrome extension that enhances the Capital One Offers Shopping Trips page with
 - adjusted order amount display with the original amount in parentheses
 - cashback amount and cashback percentage in the payout column
 
+## Scope
+
+This extension is for `capitaloneoffers.com` only.
+
+It does **not** target `capitaloneshopping.com`, which is a different site and may have different page structure and data flow.
+
 ## What it does
 
 On `https://capitaloneoffers.com/c1-offers/shopping-trips`, the extension:
@@ -35,10 +41,10 @@ On `https://capitaloneoffers.com/c1-offers/shopping-trips`, the extension:
 
 This repo is intended to be shipped as a zip release artifact.
 
-If you are building a release manually:
+Use the helper script for a repeatable release flow:
 
 ```bash
-zip -r c1offer-extension-v0.1.0.zip manifest.json content.js inject.js styles.css README.md
+./scripts/release.sh v0.1.0
 ```
 
 ## Development notes
